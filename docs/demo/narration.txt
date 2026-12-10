@@ -1,31 +1,67 @@
-You traded. You flipped. You told yourself you were beating the market.
+Most wallets can tell you what you made.
 
-Twin asks the only question that matters.
+Almost none can tell you whether you should have done nothing.
+
+Every dex. Every mint. Every late night buy.
+
+And still the only question that matters sits unanswered.
 
 Did you beat holding SOL?
 
-Paste any Solana wallet. No dashboard. No twelve metrics. A receipt.
+That is Twin.
+
+Paste any Solana address. Or print a public one. No wallet required to look.
+
+No dashboard. No twelve charts. A receipt.
 
 This trader spent two thousand four hundred dollars in thirty days.
 
-If they had only bought SOL: two thousand two hundred.
+If those same dollars had only bought SOL, they would be worth two thousand two hundred today.
 
-They made six thousand more. Two hundred seventy percent versus the twin.
+Instead. Eight thousand three hundred.
 
-Same dollars. Same window. Priced by CoinGecko. Not a vibe. A cashflow match.
+Six thousand ninety seven dollars more than the twin.
 
-Bitcoin. Gold. Tokenized S and P. The long tail. One page.
+Two hundred seventy percent.
+
+Same cash in. Same window. Priced candle by candle by CoinGecko.
+
+Not a vibe. A match.
+
+Each quote funded buy. SOL. USDC. USDT. Treated as if that dollar had bought the index at that second.
+
+Then you, now. Versus the wallet that only held SOL.
+
+Then Bitcoin. Then gold. Then tokenized S and P, on Solana.
+
+The long tail. One page. Data provided by CoinGecko.
 
 Which tokens did this?
 
 Lifetime P and L. Largest first.
 
-Tap TWO. Holders. Mint still live. Who sits above you.
+Jup SOL. Twenty one thousand.
 
-Data provided by CoinGecko.
+TWO. Eight thousand.
 
-Then seal it. One thousandth of a SOL. A memo on chain. The verdict exists outside the screenshot.
+Jito SOL. Underwater.
+
+Tap TWO.
+
+Two thousand eight hundred holders. Top ten own twenty three percent. Mint still live. Freeze still live.
+
+The wallets sitting above you. Grounded. Not a paragraph.
+
+Then seal it.
+
+One thousandth of a SOL. Burned. A memo on chain.
+
+The verdict exists outside the screenshot.
+
+Download the paper. Or put it on Solscan.
 
 Twin.
 
 You versus the wallet that only bought SOL.
+
+Built on CoinGecko. Built for Solana. Built for the Long Tail.

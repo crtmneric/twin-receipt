@@ -47,6 +47,10 @@ tmp-*.txt
 docs/demo/*.mp3
 docs/demo/*.wav
 docs/demo/*.mp4
+docs/demo/*.png
+docs/demo/*.vtt
+docs/demo/concat.txt
+docs/twin-demo.mp4
 !docs/demo/.gitkeep
 
 # env files (Vercel CLI also appends this; keep the example)

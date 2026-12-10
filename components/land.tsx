@@ -80,6 +80,12 @@ export function Land() {
 
         <div className="mt-20">
           <Attribution />
+          <a
+            href="/watch"
+            className="mt-6 block text-[12px] tracking-[0.16em] text-mute uppercase"
+          >
+            2-minute demo
+          </a>
         </div>
       </div>
     </div>

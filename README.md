@@ -6,6 +6,10 @@ Twin prints a single receipt for any Solana wallet: you versus a twin that only 
 
 Built for the [Long Tail](https://superteam.fun/earn/hackathon/long-tail) hackathon, **Analytics, Data & Media** track.
 
+- Live: [twin-receipt.vercel.app](https://twin-receipt.vercel.app)
+- Demo (2 min): [twin-receipt.vercel.app/watch](https://twin-receipt.vercel.app/watch)
+- Repo: [github.com/crtmneric/twin-receipt](https://github.com/crtmneric/twin-receipt)
+
 **Data provided by [CoinGecko](https://www.coingecko.com/en/api).**
 
 ## Screenshots
@@ -78,7 +82,7 @@ Guest path (no wallet): open the app → **Trader** → watch the paper print �
 
 Seal path: connect Phantom on the Seal screen → sign 0.001 SOL.
 
-A 3-minute recording script is in [docs/DEMO.md](docs/DEMO.md).
+Watch the 2-minute sell at [twin-receipt.vercel.app/watch](https://twin-receipt.vercel.app/watch) (also `/twin-demo.mp4`). Script in [docs/DEMO.md](docs/DEMO.md).
 
 ## Stack
 
