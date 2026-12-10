@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +40,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local scratch
+tmp-*.json
+tmp-*.txt
+docs/demo/*.mp3
+docs/demo/*.wav
+docs/demo/*.mp4
+!docs/demo/.gitkeep
+
+# env files (Vercel CLI also appends this; keep the example)
+.env*
+!.env.example

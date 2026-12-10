@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "app/api/receipt/[address]/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/token/[address]/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
