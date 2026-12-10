@@ -17,8 +17,8 @@ export default function Watch() {
         <video
           className="mt-12 w-full bg-black"
           src="/twin-demo.mp4"
+          poster="/demo-poster.png"
           controls
-          autoPlay
           playsInline
           preload="metadata"
         />
